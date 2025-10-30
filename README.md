@@ -56,7 +56,7 @@ Name	:
 2. Ruwaida AbdulSallam Alshanfari
 3. Noura Khalifa Al maqbali
 4. Azhar Saif Al Saadi
-5. Tharaya Ibrahim Al Maqbali
+5. Tharaya Ibrahim Alshukri
 	
 	
 	
